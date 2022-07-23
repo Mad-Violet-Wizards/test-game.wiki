@@ -1,13 +1,8 @@
 Welcome to the test-game wiki!
 
-# Installation on Windows
+# Setup and Building
 
-TODO
+* [[First setup]]
+* [[Project structure and building]]
 
-# Instalation on Linux
-
-TODO
-
-# Instalation on MacOS
-
-TODO
+# Reference
