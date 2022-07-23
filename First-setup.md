@@ -24,6 +24,12 @@ You might need to change the execution policy (depending on the terminal you're 
 Set-ExecutionPolicy -ExecutionPolicy Unrestricted
 ```
 
+3. After you activated the virtual environment install go to engine's /script directory and run following command.
+
+```
+pip install -r requirements.txt
+```
+
 ### First setup on Linux
 
 ### First setup on MacOS
