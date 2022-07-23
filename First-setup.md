@@ -18,6 +18,12 @@ cd env/Scripts/
 .\activate
 ```
 
+You might need to change the execution policy (depending on the terminal you're using) in this case open the terminal with administrator rights and use
+
+```
+Set-ExecutionPolicy -ExecutionPolicy Unrestricted
+```
+
 ### First setup on Linux
 
 ### First setup on MacOS
