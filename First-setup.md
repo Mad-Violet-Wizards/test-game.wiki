@@ -13,7 +13,13 @@ Python in version at least 3.x.
 2. Enter the scripts directory and create the virtual enviroment for python.
 
 ```
-py -m venv env # If you decide to change the name of this directory please remember to update .gitignore or skip adding virtualenv directory to the repository everytime you're about to commit changes.
+
+```
+If you decide to change the name of this directory please remember to update .gitignore or 
+skip adding virtualenv directory to the repository everytime you're about to commit changes.
+```
+
+py -m venv env
 cd env/Scripts/
 .\activate
 ```
